@@ -5,6 +5,6 @@ import BaseComp from './components/BaseComp.vue';
 </script>
 
 <template>
-  <BaseComp />
+  <MartinComp />
 
 </template>
